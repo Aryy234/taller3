@@ -49,3 +49,6 @@ bin/
 .env
 *.env
 !.env.example
+
+### Qdrant ###
+07.spring-rag/qdrant_storage/

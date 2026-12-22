@@ -1,0 +1,29 @@
+server:
+  port: 8090
+
+spring:
+  ai:
+    openai:
+      api-key: local-key
+      base-url: http://localhost:8080/v1
+      chat:
+        options:
+          model: modelos/gemma-4-E2B-it-Q4_K_M.gguf
+    model:
+      embedding: transformers
+    embedding:
+      transformer:
+        onnx:
+          model-uri: file:/home/aryy/Documentos/Proyectos/taller3/modelos/model_O4.onnx
+        tokenizer:
+          uri: file:/home/aryy/Documentos/Proyectos/taller3/modelos/tokenizer.json
+    vectorstore:
+      qdrant:
+        host: localhost
+        port: 6334
+        collection-name: titulacion
+        initialize-schema: true
+
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor: DEBUG
