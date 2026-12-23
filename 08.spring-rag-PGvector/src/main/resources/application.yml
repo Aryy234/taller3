@@ -1,0 +1,34 @@
+server:
+  port: 8090
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/rag
+    username: postgres
+    password: postgres
+  ai:
+    openai:
+      api-key: local-key
+      base-url: http://localhost:8081/v1
+      chat:
+        options:
+          model: modelos/gemma-4-E2B-it-Q4_K_M.gguf
+    model:
+      embedding: transformers
+    embedding:
+      transformer:
+        onnx:
+          model-uri: classpath:models/model_O4.onnx
+        tokenizer:
+          uri: classpath:models/tokenizer.json
+    vectorstore:
+      pgvector:
+        table-name: titulacion
+        dimensions: 384
+        distance-type: cosine-distance
+        index-type: hnsw
+        initialize-schema: true
+
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor: DEBUG

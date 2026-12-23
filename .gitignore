@@ -52,3 +52,8 @@ bin/
 
 ### Qdrant ###
 07.spring-rag/qdrant_storage/
+
+
+### Modelos ONNX ###
+08.spring-rag-PGvector/src/main/resources/models/*.onnx
+08.spring-rag-PGvector/src/main/resources/models/tokenizer.json

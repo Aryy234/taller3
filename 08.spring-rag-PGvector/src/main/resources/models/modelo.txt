@@ -1,0 +1,12 @@
+Modelo de embeddings: intfloat/multilingual-e5-small (384 dimensiones)
+
+El modelo no se incluye por su peso. Descargar estos dos archivos y colocarlos
+en esta misma carpeta (src/main/resources/models):
+
+model_O4.onnx (235 MB)
+https://huggingface.co/intfloat/multilingual-e5-small/resolve/main/onnx/model_O4.onnx
+
+tokenizer.json (17 MB)
+https://huggingface.co/intfloat/multilingual-e5-small/resolve/main/onnx/tokenizer.json
+
+Repositorio: https://huggingface.co/intfloat/multilingual-e5-small/tree/main/onnx
