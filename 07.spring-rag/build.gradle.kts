@@ -36,8 +36,11 @@ dependencies {
     //Vector store
     implementation("org.springframework.ai:spring-ai-starter-vector-store-qdrant")
 
+    //RAG: QuestionAnswerAdvisor
+    implementation("org.springframework.ai:spring-ai-vector-store-advisor")
+
     //Base vectorial
-    implementation("io.qdrant:client:1.20.1")
+    //implementation("io.qdrant:client:1.20.1")
 }
 
 dependencyManagement {
